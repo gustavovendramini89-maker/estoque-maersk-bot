@@ -1,20 +1,4 @@
 {
-  "20' Dry Standard | DAMAGE | MAERSK DEPOT RIO GRANDE | RIO GRANDE, BRAZIL": {
-    "type": "20' Dry Standard",
-    "condition": "DAMAGE",
-    "site": "MAERSK DEPOT RIO GRANDE",
-    "place": "RIO GRANDE, BRAZIL",
-    "price": "",
-    "quantity": 9
-  },
-  "20' Dry Standard | DAMAGE | MAFRO TRANSPORTES LTDA CUBATAO | SANTOS, BRAZIL": {
-    "type": "20' Dry Standard",
-    "condition": "DAMAGE",
-    "site": "MAFRO TRANSPORTES LTDA CUBATAO",
-    "place": "SANTOS, BRAZIL",
-    "price": "",
-    "quantity": 2
-  },
   "20' Dry Standard | DAMAGE | DEPOTCE | SANTOS, BRAZIL": {
     "type": "20' Dry Standard",
     "condition": "DAMAGE",
@@ -30,6 +14,22 @@
     "place": "SANTOS, BRAZIL",
     "price": "",
     "quantity": 7
+  },
+  "20' Dry Standard | DAMAGE | MAFRO TRANSPORTES LTDA CUBATAO | SANTOS, BRAZIL": {
+    "type": "20' Dry Standard",
+    "condition": "DAMAGE",
+    "site": "MAFRO TRANSPORTES LTDA CUBATAO",
+    "place": "SANTOS, BRAZIL",
+    "price": "",
+    "quantity": 2
+  },
+  "20' Dry Standard | DAMAGE | MAERSK DEPOT RIO GRANDE | RIO GRANDE, BRAZIL": {
+    "type": "20' Dry Standard",
+    "condition": "DAMAGE",
+    "site": "MAERSK DEPOT RIO GRANDE",
+    "place": "RIO GRANDE, BRAZIL",
+    "price": "",
+    "quantity": 9
   },
   "20' Dry Standard | DAMAGE | VALE DO TIBAGI TRANSPORTES LOGISTICA | PARANAGUA, BRAZIL": {
     "type": "20' Dry Standard",
@@ -55,6 +55,22 @@
     "price": "",
     "quantity": 1
   },
+  "40' Dry High | DAMAGE | VALE DO TIBAGI TRANSPORTES LOGISTICA | PARANAGUA, BRAZIL": {
+    "type": "40' Dry High",
+    "condition": "DAMAGE",
+    "site": "VALE DO TIBAGI TRANSPORTES LOGISTICA",
+    "place": "PARANAGUA, BRAZIL",
+    "price": "$1,143.00",
+    "quantity": 15
+  },
+  "40' Dry High | DAMAGE | TRANSTEC SAO VICENTE | SANTOS, BRAZIL": {
+    "type": "40' Dry High",
+    "condition": "DAMAGE",
+    "site": "TRANSTEC SAO VICENTE",
+    "place": "SANTOS, BRAZIL",
+    "price": "$1,750.00",
+    "quantity": 1
+  },
   "40' Dry High | AS IS | SUAPE TERMINAL | SUAPE, BRAZIL": {
     "type": "40' Dry High",
     "condition": "AS IS",
@@ -77,38 +93,6 @@
     "site": "VALE DO TIBAGI TRANSPORTES LOGISTICA",
     "place": "PARANAGUA, BRAZIL",
     "price": "$1,214.00",
-    "quantity": 4
-  },
-  "40' Dry High | DAMAGE | TRANSTEC SAO VICENTE | SANTOS, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "DAMAGE",
-    "site": "TRANSTEC SAO VICENTE",
-    "place": "SANTOS, BRAZIL",
-    "price": "$1,750.00",
-    "quantity": 1
-  },
-  "40' Dry High | DAMAGE | MAFRO TRANSPORTES LTDA CUBATAO | SANTOS, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "DAMAGE",
-    "site": "MAFRO TRANSPORTES LTDA CUBATAO",
-    "place": "SANTOS, BRAZIL",
-    "price": "$1,357.00",
-    "quantity": 26
-  },
-  "40' Dry High | DAMAGE | VALE DO TIBAGI TRANSPORTES LOGISTICA | PARANAGUA, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "DAMAGE",
-    "site": "VALE DO TIBAGI TRANSPORTES LOGISTICA",
-    "place": "PARANAGUA, BRAZIL",
-    "price": "$1,143.00",
-    "quantity": 15
-  },
-  "40' Dry High | DAMAGE | MAERSK DEPOT RIO GRANDE | RIO GRANDE, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "DAMAGE",
-    "site": "MAERSK DEPOT RIO GRANDE",
-    "place": "RIO GRANDE, BRAZIL",
-    "price": "$1,000.00",
-    "quantity": 1
+    "quantity": 3
   }
 }
