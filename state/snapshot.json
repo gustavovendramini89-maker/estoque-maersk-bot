@@ -1,19 +1,11 @@
 {
-  "20' Dry Standard | DAMAGE | ZIRANLOG LOGISTICA LTDA | RIO DE JANEIRO, BRAZIL": {
+  "20' Dry Standard | DAMAGE | DALASTRA MONIT CARG TRANS | SANTOS, BRAZIL": {
     "type": "20' Dry Standard",
     "condition": "DAMAGE",
-    "site": "ZIRANLOG LOGISTICA LTDA",
-    "place": "RIO DE JANEIRO, BRAZIL",
+    "site": "DALASTRA MONIT CARG TRANS",
+    "place": "SANTOS, BRAZIL",
     "price": "",
     "quantity": 2
-  },
-  "20' Dry Standard | DAMAGE | TS2 TRANSPORTES E SERVICOS LTDA | RIO GRANDE, BRAZIL": {
-    "type": "20' Dry Standard",
-    "condition": "DAMAGE",
-    "site": "TS2 TRANSPORTES E SERVICOS LTDA",
-    "place": "RIO GRANDE, BRAZIL",
-    "price": "",
-    "quantity": 15
   },
   "20' Dry Standard | DAMAGE | DEPOTCE | SANTOS, BRAZIL": {
     "type": "20' Dry Standard",
@@ -31,13 +23,13 @@
     "price": "",
     "quantity": 25
   },
-  "20' Dry Standard | DAMAGE | VBR LOGISTICA LTDA | RIO GRANDE, BRAZIL": {
+  "20' Dry Standard | DAMAGE | TS2 TRANSPORTES E SERVICOS LTDA | RIO GRANDE, BRAZIL": {
     "type": "20' Dry Standard",
     "condition": "DAMAGE",
-    "site": "VBR LOGISTICA LTDA",
+    "site": "TS2 TRANSPORTES E SERVICOS LTDA",
     "place": "RIO GRANDE, BRAZIL",
     "price": "",
-    "quantity": 1
+    "quantity": 15
   },
   "20' Dry Standard | DAMAGE | MAERSK DEPOT RIO GRANDE | RIO GRANDE, BRAZIL": {
     "type": "20' Dry Standard",
@@ -47,14 +39,6 @@
     "price": "",
     "quantity": 15
   },
-  "20' Dry Standard | DAMAGE | DALASTRA MONIT CARG TRANS | SANTOS, BRAZIL": {
-    "type": "20' Dry Standard",
-    "condition": "DAMAGE",
-    "site": "DALASTRA MONIT CARG TRANS",
-    "place": "SANTOS, BRAZIL",
-    "price": "",
-    "quantity": 2
-  },
   "20' Dry Standard | DAMAGE | ABALOG NAVEGANTES | ITAJAI, BRAZIL": {
     "type": "20' Dry Standard",
     "condition": "DAMAGE",
@@ -63,28 +47,20 @@
     "price": "",
     "quantity": 1
   },
-  "40' Dry High | AS IS | SUAPE TERMINAL | SUAPE, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "AS IS",
-    "site": "SUAPE TERMINAL",
-    "place": "SUAPE, BRAZIL",
-    "price": "$9,999.00",
-    "quantity": 3
+  "20' Dry Standard | DAMAGE | ZIRANLOG LOGISTICA LTDA | RIO DE JANEIRO, BRAZIL": {
+    "type": "20' Dry Standard",
+    "condition": "DAMAGE",
+    "site": "ZIRANLOG LOGISTICA LTDA",
+    "place": "RIO DE JANEIRO, BRAZIL",
+    "price": "",
+    "quantity": 2
   },
-  "40' Dry High | AS IS | TOMIASI TRANSPORTE LTDA | MANAUS, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "AS IS",
-    "site": "TOMIASI TRANSPORTE LTDA",
-    "place": "MANAUS, BRAZIL",
-    "price": "$1,571.00",
-    "quantity": 6
-  },
-  "40' Dry High | AS IS | APM TERMINALS PECEM OPERACOES | PECEM, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "AS IS",
-    "site": "APM TERMINALS PECEM OPERACOES",
-    "place": "PECEM, BRAZIL",
-    "price": "$1,429.00",
+  "20' Dry Standard | DAMAGE | VBR LOGISTICA LTDA | RIO GRANDE, BRAZIL": {
+    "type": "20' Dry Standard",
+    "condition": "DAMAGE",
+    "site": "VBR LOGISTICA LTDA",
+    "place": "RIO GRANDE, BRAZIL",
+    "price": "",
     "quantity": 1
   },
   "40' Dry High | AS IS | TRANSTEC SAO VICENTE | SANTOS, BRAZIL": {
@@ -95,21 +71,13 @@
     "price": "$2,000.00",
     "quantity": 8
   },
-  "40' Dry High | AS IS | KOMBOOGIE | SUAPE, BRAZIL": {
+  "40' Dry High | AS IS | SUAPE TERMINAL | SUAPE, BRAZIL": {
     "type": "40' Dry High",
     "condition": "AS IS",
-    "site": "KOMBOOGIE",
+    "site": "SUAPE TERMINAL",
     "place": "SUAPE, BRAZIL",
-    "price": "$1,429.00",
-    "quantity": 4
-  },
-  "40' Dry High | AS IS | SUPER TERMINAIS COMERCIO E IND. | MANAUS, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "AS IS",
-    "site": "SUPER TERMINAIS COMERCIO E IND.",
-    "place": "MANAUS, BRAZIL",
-    "price": "$1,571.00",
-    "quantity": 5
+    "price": "$9,999.00",
+    "quantity": 3
   },
   "40' Dry High | DAMAGE | TRANSTEC SAO VICENTE | SANTOS, BRAZIL": {
     "type": "40' Dry High",
@@ -125,6 +93,14 @@
     "site": "TRANSPORTE E COMERCIO FASSINA LTDA",
     "place": "SANTOS, BRAZIL",
     "price": "$1,357.00",
+    "quantity": 1
+  },
+  "40' Dry High | AS IS | DEPOT SANTOS BRASIL IMBITUBA SA | IMBITUBA, BRAZIL": {
+    "type": "40' Dry High",
+    "condition": "AS IS",
+    "site": "DEPOT SANTOS BRASIL IMBITUBA SA",
+    "place": "IMBITUBA, BRAZIL",
+    "price": "$1,857.00",
     "quantity": 1
   }
 }
