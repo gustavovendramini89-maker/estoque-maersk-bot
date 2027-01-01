@@ -1,12 +1,4 @@
 {
-  "20' Dry Standard | DAMAGE | DALASTRA MONIT CARG TRANS | SANTOS, BRAZIL": {
-    "type": "20' Dry Standard",
-    "condition": "DAMAGE",
-    "site": "DALASTRA MONIT CARG TRANS",
-    "place": "SANTOS, BRAZIL",
-    "price": "",
-    "quantity": 2
-  },
   "20' Dry Standard | DAMAGE | DEPOTCE | SANTOS, BRAZIL": {
     "type": "20' Dry Standard",
     "condition": "DAMAGE",
@@ -14,14 +6,6 @@
     "place": "SANTOS, BRAZIL",
     "price": "",
     "quantity": 134
-  },
-  "20' Dry Standard | DAMAGE | TRANSPORTE E COMERCIO FASSINA LTDA | SANTOS, BRAZIL": {
-    "type": "20' Dry Standard",
-    "condition": "DAMAGE",
-    "site": "TRANSPORTE E COMERCIO FASSINA LTDA",
-    "place": "SANTOS, BRAZIL",
-    "price": "",
-    "quantity": 25
   },
   "20' Dry Standard | DAMAGE | TS2 TRANSPORTES E SERVICOS LTDA | RIO GRANDE, BRAZIL": {
     "type": "20' Dry Standard",
@@ -39,11 +23,19 @@
     "price": "",
     "quantity": 15
   },
-  "20' Dry Standard | DAMAGE | ABALOG NAVEGANTES | ITAJAI, BRAZIL": {
+  "20' Dry Standard | DAMAGE | TRANSPORTE E COMERCIO FASSINA LTDA | SANTOS, BRAZIL": {
     "type": "20' Dry Standard",
     "condition": "DAMAGE",
-    "site": "ABALOG NAVEGANTES",
-    "place": "ITAJAI, BRAZIL",
+    "site": "TRANSPORTE E COMERCIO FASSINA LTDA",
+    "place": "SANTOS, BRAZIL",
+    "price": "",
+    "quantity": 25
+  },
+  "20' Dry Standard | DAMAGE | VBR LOGISTICA LTDA | RIO GRANDE, BRAZIL": {
+    "type": "20' Dry Standard",
+    "condition": "DAMAGE",
+    "site": "VBR LOGISTICA LTDA",
+    "place": "RIO GRANDE, BRAZIL",
     "price": "",
     "quantity": 1
   },
@@ -55,13 +47,29 @@
     "price": "",
     "quantity": 2
   },
-  "20' Dry Standard | DAMAGE | VBR LOGISTICA LTDA | RIO GRANDE, BRAZIL": {
+  "20' Dry Standard | DAMAGE | ABALOG NAVEGANTES | ITAJAI, BRAZIL": {
     "type": "20' Dry Standard",
     "condition": "DAMAGE",
-    "site": "VBR LOGISTICA LTDA",
-    "place": "RIO GRANDE, BRAZIL",
+    "site": "ABALOG NAVEGANTES",
+    "place": "ITAJAI, BRAZIL",
     "price": "",
     "quantity": 1
+  },
+  "20' Dry Standard | DAMAGE | DALASTRA MONIT CARG TRANS | SANTOS, BRAZIL": {
+    "type": "20' Dry Standard",
+    "condition": "DAMAGE",
+    "site": "DALASTRA MONIT CARG TRANS",
+    "place": "SANTOS, BRAZIL",
+    "price": "",
+    "quantity": 2
+  },
+  "40' Dry High | AS IS | SUAPE TERMINAL | SUAPE, BRAZIL": {
+    "type": "40' Dry High",
+    "condition": "AS IS",
+    "site": "SUAPE TERMINAL",
+    "place": "SUAPE, BRAZIL",
+    "price": "$9,999.00",
+    "quantity": 3
   },
   "40' Dry High | AS IS | TRANSTEC SAO VICENTE | SANTOS, BRAZIL": {
     "type": "40' Dry High",
@@ -71,13 +79,13 @@
     "price": "$2,000.00",
     "quantity": 8
   },
-  "40' Dry High | AS IS | SUAPE TERMINAL | SUAPE, BRAZIL": {
+  "40' Dry High | AS IS | DEPOT SANTOS BRASIL IMBITUBA SA | IMBITUBA, BRAZIL": {
     "type": "40' Dry High",
     "condition": "AS IS",
-    "site": "SUAPE TERMINAL",
-    "place": "SUAPE, BRAZIL",
-    "price": "$9,999.00",
-    "quantity": 3
+    "site": "DEPOT SANTOS BRASIL IMBITUBA SA",
+    "place": "IMBITUBA, BRAZIL",
+    "price": "$1,857.00",
+    "quantity": 1
   },
   "40' Dry High | DAMAGE | TRANSTEC SAO VICENTE | SANTOS, BRAZIL": {
     "type": "40' Dry High",
@@ -93,14 +101,6 @@
     "site": "TRANSPORTE E COMERCIO FASSINA LTDA",
     "place": "SANTOS, BRAZIL",
     "price": "$1,357.00",
-    "quantity": 1
-  },
-  "40' Dry High | AS IS | DEPOT SANTOS BRASIL IMBITUBA SA | IMBITUBA, BRAZIL": {
-    "type": "40' Dry High",
-    "condition": "AS IS",
-    "site": "DEPOT SANTOS BRASIL IMBITUBA SA",
-    "place": "IMBITUBA, BRAZIL",
-    "price": "$1,857.00",
     "quantity": 1
   }
 }
